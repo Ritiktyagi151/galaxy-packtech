@@ -1,0 +1,42 @@
+{
+  "meta": {
+    "title": "About Galaxy PackTech",
+    "description": "Pioneering packaging solutions for a sustainable future",
+    "breadcrumb": "About Us"
+  },
+  "contact": {
+    "title": "Quick Contact",
+    "address": "Galaxy PackTech Headquarters, Industrial Zone",
+    "phone": "+1 (123) 456-7890",
+    "email": "info@galaxypacktech.com"
+  },
+  "sections": [
+    {
+      "id": "company-profile",
+      "path": "company-profile",
+      "title": "Company Profile",
+      "type": "standard",
+      "content": {
+        "description": [
+          "Galaxy PackTech is a leading packaging solutions provider with over 25 years of experience...",
+          "Our company operates state-of-the-art manufacturing facilities across three continents..."
+        ],
+        "achievements": [
+          "Recognized as 'Packaging Innovator of the Year' 2022",
+          "ISO 9001:2015 certified manufacturing facilities",
+          "Over 150 patents in packaging technology"
+        ]
+      }
+    },
+    {
+      "id": "vision-mission",
+      "path": "vision-mission",
+      "title": "Vision & Mission",
+      "type": "vision-mission",
+      "content": {
+        "vision": "To be the global leader in sustainable packaging solutions",
+        "mission": "To deliver innovative, eco-friendly packaging that meets our clients' needs..."
+      }
+    }
+  ]
+}
